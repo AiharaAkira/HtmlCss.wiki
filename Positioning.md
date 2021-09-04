@@ -135,3 +135,8 @@ positioning, CSS를 이용해서 HTML 엘리먼트들의 위치를 제어하는 
 > 자식 엘리먼트의 크기에 따라서 부모 엘리먼트의 크기가 자동으로 변경된다.
 > position 속성의 값을 지정하지 않으면 기본적으로 static의 값이 주어진다.
 > left, top, right, bottom과 같은 offset이 무시된다.
+
+source:
+https://www.codeit.kr/learn/courses/web-publishing/567
+
+https://opentutorials.org/course/1074/60
